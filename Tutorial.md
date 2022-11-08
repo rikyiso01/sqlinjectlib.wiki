@@ -24,6 +24,17 @@ First of all you need to find out the type of injection you need
 > post can be anything that sends our query to the server and returns its response
 > We need to return the result of our query, in our case response
 > 
+> Now we need to build our SQLInjector object, in this case we use an UnionInjector object
+> ```python
+> inject = UnionInjector(union_injection, database_type=MySQL())
+> ```
 > 
-> 
+> This object contains all the code we need to have a nice console to use to perform our injection
+> You need to know the database type, in our example we use MySQL
+>
+> Now to use the object and have our console we use its main method
+> ```python
+> inject.main()
+> ```
+>
 >
